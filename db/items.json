@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "categoryId": "2",
+    "locationId": "2",
+    "name": "Ноутбук HP ProBook 450",
+    "description": "Рабочий ноутбук",
+    "image": null,
+    "registeredAt": "2026-03-06"
+  },
+  {
+    "id": "2",
+    "categoryId": "1",
+    "locationId": "1",
+    "name": "Кресло компьютерное KK-345",
+    "description": "Кресло директора",
+    "image": null,
+    "registeredAt": "2026-03-05"
+  },
+  {
+    "id": "3",
+    "categoryId": "1",
+    "locationId": "2",
+    "name": "Монитор Samsung",
+    "description": "27дюйм",
+    "image": "/public/uploads/1772819345144_ru-c27r5-lc27r500fhixci-frontblack-166213407.avif",
+    "registeredAt": "06.03.2026"
+  }
+]
